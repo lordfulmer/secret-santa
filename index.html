@@ -92,8 +92,8 @@ ul{padding-left:20px;margin:8px 0 0}li{margin:4px 0}
 
 <script>
 {
-const PEOPLE = ["Arnold","Ash","Kaci","Tawana","Aunt Steph","Chloe","Mimi","Alexandria","Uncle Chris"];
-const D = "MTMwLjg1LjE5NS4yNi45LjEyMi4yMDEuNjMuMTQy", K = 195;
+const PEOPLE = ["Arnold","Ash","Kaci","Tawana","Aunt Steph","Chloe","Mimi"];
+const D = "MjM1LjE5MC44My4xMzEuMTc5LjIyNy41NQ==", K = 802;
 const $ = id => document.getElementById(id);
 const vals = atob(D).split(".").map(Number);
 const match = g => { for (let r = 0; r < PEOPLE.length; r++) if ((r * 31 + g * 17 + K) % 251 === vals[g]) return r; return -1; };
